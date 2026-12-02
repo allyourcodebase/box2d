@@ -1,6 +1,8 @@
 # Box2D
 
 This is the [Box2D](https://box2d.org/) physics engine packaged for the Zig build system.
+The upstream repo has a build.zig, so now this repo has been archived.
+
 
 ## Usage
 
